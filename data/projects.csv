@@ -1,0 +1,9 @@
+project_id,name,goal,deadline,current_amount,category,created_at
+12345678,Smart Home IoT Kit,50000,2025-12-31,37000,Technology,2025-01-01
+23456789,Eco-Friendly Water Bottle,25000,2025-11-15,328500,Environment,2025-01-02
+34567890,Educational Board Game,15000,2025-10-20,12000,Education,2025-01-03
+45678901,Artisan Coffee Roastery,75000,2026-01-30,22000,Food,2025-01-04
+56789012,Mobile App for Meditation,30000,2025-12-10,18500,Health,2025-01-05
+67890123,Sustainable Fashion Line,40000,2025-11-25,35000,Fashion,2025-01-06
+78901234,Community Garden Project,20000,2025-10-15,5500,Environment,2025-01-07
+89012345,VR Learning Platform,100000,2026-02-28,45000,Technology,2025-01-08

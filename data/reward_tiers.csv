@@ -1,0 +1,10 @@
+tier_id,project_id,name,min_amount,quota,remaining
+1,12345678,Early Bird Kit,500,50,30
+2,12345678,Complete Kit,1000,30,24
+3,12345678,Premium Package,2000,10,7
+4,23456789,Single Bottle,250,100,75
+5,23456789,Family Pack,800,50,38
+6,34567890,Standard Game,300,200,160
+7,34567890,Deluxe Edition,600,100,85
+8,45678901,Coffee Lover,150,500,350
+9,45678901,Roaster's Choice,400,200,180
